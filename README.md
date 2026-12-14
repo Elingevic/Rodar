@@ -2,7 +2,7 @@
 
 > Tu seguro arranca cuando arranca tu turno.
 
-Seguro por jornada para repartidores y motorizados de plataformas de delivery en Venezuela. La cobertura se activa cuando el repartidor se conecta a la app y se apaga cuando se desconecta. La plataforma paga solo las horas en la vía y cumple los seguros que exige el INTT. Postulación a **AseguraTech26**, desafío 3 (nuevos modelos de distribución).
+Seguro por jornada para repartidores y motorizados de plataformas de delivery en Venezuela. La cobertura se activa cuando el repartidor se conecta a la app y se apaga cuando se desconecta. El repartidor paga centavos por minuto, descontados de cada viaje; la plataforma, como tomador de la póliza colectiva, los retiene, paga a la aseguradora y cumple los seguros que exige el INTT. Postulación a **AseguraTech26**, desafío 3 (nuevos modelos de distribución).
 
 ## Carpetas
 
@@ -38,7 +38,7 @@ npx vercel --prod
 |---|---|---|
 | Inicio | `#/` | Problema, solución y acceso a las vistas |
 | Repartidor | `#/repartidor` | App en un teléfono: iniciar y terminar turno, costo por minuto, código de verificación, reporte de accidente en 3 pasos con clave de atención médica, historial |
-| Plataforma | `#/plataforma` | Flota cubierta en vivo, cumplimiento INTT, constancia imprimible, costo por hora frente a póliza fija, siniestros e integración por API |
+| Plataforma | `#/plataforma` | Flota cubierta en vivo, cumplimiento INTT, constancia imprimible, primas retenidas frente a póliza fija, siniestros e integración por API |
 | Aseguradora | `#/aseguradora` | Exposición por hora, prima devengada, siniestralidad, mapa de siniestros por día y franja, aprobación y pago de siniestros |
 | Verificar | `#/verificar?c=CODIGO` | Lo que ve un fiscal: cobertura vigente o no en este momento |
 

@@ -160,7 +160,7 @@ function landing() {
       <div class="aparecer">
         <span class="chip">🏁 AseguraTech26 · Desafío 3: nuevos modelos de distribución</span>
         <h1>Tu seguro arranca<br>cuando <span>arranca tu turno.</span></h1>
-        <p class="lead">Rodar es un seguro por jornada para repartidores y motorizados de plataformas de delivery. Se activa al conectarse a la app, se cobra solo por las horas en la calle y le permite a la plataforma cumplir los seguros que hoy exige el INTT.</p>
+        <p class="lead">Rodar es un seguro por jornada para repartidores y motorizados de plataformas de delivery. Se activa al conectarse a la app, cuesta centavos por minuto descontados de cada viaje y le permite a la plataforma cumplir los seguros que hoy exige el INTT.</p>
         <div class="ctas">
           <a class="btn btn-pri btn-lg" href="#/repartidor">Probar como repartidor</a>
           <a class="btn btn-borde btn-lg" href="#/plataforma">Ver panel de la plataforma</a>
@@ -168,7 +168,7 @@ function landing() {
         <div class="hero-datos">
           <div><b>270–300 mil</b><span>motos en delivery y transporte móvil</span></div>
           <div><b>RC + seguro médico</b><span>exigidos por el INTT a las plataformas (ago. 2026)</span></div>
-          <div><b>Por hora</b><span>se paga solo el tiempo en la vía</span></div>
+          <div><b>Por minuto</b><span>descontado de cada viaje, solo en la vía</span></div>
         </div>
       </div>
       <div class="hero-tarjeta aparecer" style="animation-delay:.1s">
@@ -177,7 +177,7 @@ function landing() {
           <div class="lt-item"><span class="hora">07:58</span><b>Carlos se conecta en la app de delivery</b><span>Rodar activa su cobertura en ese instante.</span></div>
           <div class="lt-item"><span class="hora">12:40</span><b>Un fiscal le pide el seguro</b><span>Muestra su código y el fiscal ve la cobertura vigente en tiempo real.</span></div>
           <div class="lt-item"><span class="hora">18:21</span><b>Sufre una caída en hora pico</b><span>Reporta desde el teléfono y recibe una clave de atención médica.</span></div>
-          <div class="lt-item"><span class="hora">20:05</span><b>Se desconecta</b><span>La cobertura se apaga. La plataforma paga 8 horas, no un año.</span></div>
+          <div class="lt-item"><span class="hora">20:05</span><b>Se desconecta</b><span>La cobertura se apaga. Pagó 8 horas con centavos descontados de sus viajes, no un año.</span></div>
         </div>
       </div>
     </div>
@@ -200,7 +200,7 @@ function landing() {
     <div class="grid-4">
       <div class="tarjeta"><div class="paso-n">1</div><h3>La plataforma se integra</h3><p>Con una API, la app de delivery avisa a Rodar cuando un repartidor se conecta y se desconecta.</p></div>
       <div class="tarjeta"><div class="paso-n">2</div><h3>La cobertura se activa sola</h3><p>Responsabilidad civil en reparto y accidentes personales, respaldados por una aseguradora autorizada.</p></div>
-      <div class="tarjeta"><div class="paso-n">3</div><h3>Se cobra por hora</h3><p>La plataforma paga las horas reales en la vía, con un tope diario. Sin pagar por cuentas inactivas.</p></div>
+      <div class="tarjeta"><div class="paso-n">3</div><h3>Se cobra de cada viaje</h3><p>Centavos por minuto descontados de cada viaje, con un tope diario. La plataforma los retiene y paga una sola factura a la aseguradora.</p></div>
       <div class="tarjeta"><div class="paso-n">4</div><h3>Todo queda verificable</h3><p>Constancia para el INTT, código de verificación en la calle y reporte de siniestros desde el teléfono.</p></div>
     </div>
   </section>
@@ -211,7 +211,7 @@ function landing() {
     <p class="lead">Lo que hagas como repartidor aparece al instante en los paneles de la plataforma y de la aseguradora.</p>
     <div class="banda-roles">
       <a class="tarjeta rol-card" href="#/repartidor"><div class="card-ic">🛵</div><h3>Repartidor</h3><p>Inicia un turno, muestra tu código de verificación y reporta un accidente.</p><div class="ir">Abrir app →</div></a>
-      <a class="tarjeta rol-card" href="#/plataforma"><div class="card-ic">📦</div><h3>Plataforma de delivery</h3><p>Flota cubierta en tiempo real, cumplimiento INTT, costo por hora e integración.</p><div class="ir">Abrir panel →</div></a>
+      <a class="tarjeta rol-card" href="#/plataforma"><div class="card-ic">📦</div><h3>Plataforma de delivery</h3><p>Flota cubierta en tiempo real, cumplimiento INTT, primas retenidas por viaje e integración.</p><div class="ir">Abrir panel →</div></a>
       <a class="tarjeta rol-card" href="#/aseguradora"><div class="card-ic">🏢</div><h3>Aseguradora</h3><p>Exposición por hora, prima devengada, mapa de siniestralidad y gestión de siniestros.</p><div class="ir">Abrir panel →</div></a>
     </div>
   </section>
@@ -230,12 +230,12 @@ function repartidor() {
         <h2>Así se ve Rodar dentro de la app de delivery.</h2>
         <p>Para el repartidor no hay trámites: su cobertura sigue a su jornada. En producción, el turno lo inicia la propia app de la plataforma por API. Aquí lo puedes hacer con un botón.</p>
         <ol>
-          <li><b>Inicia el turno</b><span>La cobertura se activa al instante y el costo corre por minuto, con un tope diario.</span></li>
+          <li><b>Inicia el turno</b><span>La cobertura se activa al instante y el costo corre por minuto: se descuenta de cada viaje, con un tope diario.</span></li>
           <li><b>Muestra tu código</b><span>Ante un fiscal o en un accidente, el código prueba que tienes cobertura vigente en ese momento.</span></li>
           <li><b>Reporta un accidente</b><span>En 3 pasos: qué pasó, quién resultó herido y fotos. Si hay heridos, recibes una clave de atención médica.</span></li>
           <li><b>Revisa los otros paneles</b><span>Tu turno y tu reporte aparecen en el panel de la <a href="#/plataforma">plataforma</a> y de la <a href="#/aseguradora">aseguradora</a>.</span></li>
         </ol>
-        <div class="nota"><b>Tarifa referencial de la demo:</b> ${usd(TARIFA.hora)} por hora con tope de ${usd(TARIFA.topeDia)} por día, pagados por la plataforma. El RCV obligatorio de la moto sigue siendo del propietario; Rodar cubre la actividad de reparto por encima de ese límite.</div>
+        <div class="nota"><b>Tarifa referencial de la demo:</b> ${usd(TARIFA.hora)} por hora con tope de ${usd(TARIFA.topeDia)} por día, descontados de cada viaje del repartidor. La plataforma los retiene y paga a la aseguradora. El RCV obligatorio de la moto sigue siendo del propietario; Rodar cubre la actividad de reparto por encima de ese límite.</div>
         <div class="demo-ctrl no-imprimir">
           <button class="btn btn-borde btn-sm" data-acc="adelantar" ${S.turno ? "" : "disabled"}>⏩ Simular +1 hora de turno</button>
           <button class="btn btn-borde btn-sm" data-acc="viaje" ${S.turno ? "" : "disabled"}>${S.turno && S.turno.viaje ? "🧍 Terminar viaje con pasajero" : "🧍 Simular viaje con pasajero"}</button>
@@ -289,7 +289,7 @@ function tabInicio() {
       <div class="reloj" id="reloj">${duracion(ms)}</div>
       <div class="met">
         <div><b id="costo">${usd(costoTurno(ms), 3)}</b>costo del turno</div>
-        <div><b>MotoYa</b>lo paga</div>
+        <div><b>Por viaje</b>se descuenta</div>
         <div><b>${t.viaje ? "Sí" : "No"}</b>pasajero a bordo</div>
       </div>
     </div>
@@ -323,10 +323,10 @@ function tabHistorial() {
   const total = S.semana.reduce((a, d) => a + d.h, 0);
   const costo = S.semana.reduce((a, d) => a + Math.min(d.h * TARIFA.hora, TARIFA.topeDia), 0);
   return `<div class="app-titulo" style="margin-top:6px">Esta semana</div>
-    <p class="app-sub">Horas cubiertas y lo que pagó MotoYa por tu protección.</p>
+    <p class="app-sub">Horas cubiertas y lo que se descontó de tus viajes por tu protección.</p>
     <div class="mini" style="display:flex;gap:16px">
       <div style="flex:1"><div style="font-size:24px;font-weight:800">${total.toFixed(1)} h</div><div class="sub">cubiertas</div></div>
-      <div style="flex:1"><div style="font-size:24px;font-weight:800">${usd(costo)}</div><div class="sub">pagado por la plataforma</div></div>
+      <div style="flex:1"><div style="font-size:24px;font-weight:800">${usd(costo)}</div><div class="sub">descontado de tus viajes</div></div>
     </div>
     <div class="mini">${S.semana.map((d) => `<div class="hist"><span>${d.d}</span><span>${d.h.toFixed(1)} h · <b>${usd(Math.min(d.h * TARIFA.hora, TARIFA.topeDia))}</b></span></div>`).join("")}</div>
     <div class="mini"><h4>Mis siniestros</h4>${(() => {
@@ -396,7 +396,7 @@ function plataforma() {
     <div class="kpis">
       <div class="kpi"><div class="v" style="color:var(--verde)">${ent(enVia)}</div><div class="e">repartidores cubiertos ahora</div><div class="d"><span class="badge b-verde"><span class="punto vivo"></span> en vivo</span></div></div>
       <div class="kpi"><div class="v">${ent(horasMes)}</div><div class="e">horas cubiertas este mes</div><div class="d">${ent(PLATAFORMA.activosMes)} de ${ent(PLATAFORMA.registrados)} registrados trabajaron</div></div>
-      <div class="kpi"><div class="v">${usd(costoMes, 0)}</div><div class="e">costo del mes (por hora)</div><div class="d">${usd(costoMes / PLATAFORMA.activosMes)} por repartidor activo</div></div>
+      <div class="kpi"><div class="v">${usd(costoMes, 0)}</div><div class="e">primas retenidas del mes</div><div class="d">${usd(costoMes / PLATAFORMA.activosMes)} por repartidor activo, descontados de sus viajes</div></div>
       <div class="kpi"><div class="v">${misSin.filter((s) => s.estado !== "Pagado").length}</div><div class="e">siniestros abiertos</div><div class="d">${misSin.length} reportados en total</div></div>
     </div>
     <div class="rejilla-2">
@@ -447,12 +447,12 @@ function plataforma() {
           </ul>
         </div>
         <div class="tarjeta">
-          <h2 class="sec">💵 Por hora vs. póliza fija</h2>
+          <h2 class="sec">💵 Por minuto vs. póliza fija</h2>
           <div style="display:flex;gap:14px;margin-top:4px">
             <div style="flex:1"><div class="sub">Póliza fija por moto registrada</div><div style="font-size:22px;font-weight:750;color:var(--t500);text-decoration:line-through">${usd(fijo, 0)}<span style="font-size:13px">/mes</span></div></div>
-            <div style="flex:1"><div class="sub">Rodar, por hora en la vía</div><div style="font-size:22px;font-weight:750;color:var(--verde)">${usd(costoMes, 0)}<span style="font-size:13px">/mes</span></div></div>
+            <div style="flex:1"><div class="sub">Rodar, por minuto en la vía</div><div style="font-size:22px;font-weight:750;color:var(--verde)">${usd(costoMes, 0)}<span style="font-size:13px">/mes</span></div></div>
           </div>
-          <div class="nota" style="margin-top:12px">Ahorro estimado de <b>${Math.round(ahorro * 100)}%</b>: ${ent(PLATAFORMA.registrados - PLATAFORMA.activosMes)} cuentas registradas no trabajaron este mes y no generan costo. <span class="sub">Cifras referenciales de demostración.</span></div>
+          <div class="nota" style="margin-top:12px">Ahorro estimado para la flota de <b>${Math.round(ahorro * 100)}%</b>: ${ent(PLATAFORMA.registrados - PLATAFORMA.activosMes)} cuentas registradas no trabajaron este mes y no generan costo. <span class="sub">Cifras referenciales de demostración.</span></div>
         </div>
         <div class="tarjeta">
           <h2 class="sec">🚨 Siniestros de la flota</h2>
@@ -619,7 +619,7 @@ document.addEventListener("click", (e) => {
       return modal(`<div style="text-align:center"><div style="font-size:40px">🏁</div><h3>Turno terminado</h3>
         <p class="sub">Tu cobertura se apagó a las ${hhmm(fin)}.</p>
         <div class="constancia" style="text-align:left"><div class="fila"><span>Duración</span><b>${duracion(ms)}</b></div>
-        <div class="fila"><span>Costo del turno</span><b>${usd(costoTurno(ms), 3)}</b></div><div class="fila"><span>Pagado por</span><b>${PLATAFORMA.nombre}</b></div></div>
+        <div class="fila"><span>Costo del turno</span><b>${usd(costoTurno(ms), 3)}</b></div><div class="fila"><span>Pagado con</span><b>Descuento de tus viajes</b></div></div>
         <button class="btn btn-osc bloque" style="margin-top:16px" data-cerrar>Listo</button></div>`);
     }
     case "adelantar":
